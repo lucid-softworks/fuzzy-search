@@ -1,0 +1,13 @@
+minimumReleaseAge: 10080
+trustPolicy: no-downgrade
+minimumReleaseAgeExclude:
+  - "@lucid-softworks/oxfmt-config@0.1.1"
+  - "@lucid-softworks/oxlint-config@0.1.0"
+  - "@lucid-softworks/tsconfig@0.1.0"
+  - "@lucid-softworks/vitest-config@0.1.1"
+  - "@oxfmt/*"
+  - "@oxlint/*"
+  - "@publint/pack@0.1.6"
+  - "oxfmt@0.60.0"
+  - "oxlint@1.75.0"
+  - "publint@0.3.22"
