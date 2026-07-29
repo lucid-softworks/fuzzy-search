@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/fuzzy-search",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Fast, dependency-free fuzzy search with reusable indexes and match highlighting.",
   "keywords": [
     "autocomplete",
